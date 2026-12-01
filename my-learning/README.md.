@@ -1,0 +1,104 @@
+# Machine Learning – My Learning Journey
+
+## 🎯 Goal
+Learn Machine Learning from fundamentals to practical implementation using Microsoft's Machine Learning for Beginners curriculum.
+
+**Learning environment:** Google Colab  
+**Programming language:** Python  
+**Main library:** Scikit-learn  
+**Duration:** 1 Month  
+**Source:** [Microsoft ML for Beginners](https://github.com/microsoft/ML-For-Beginners)
+
+---
+
+## 📚 Learning Roadmap
+
+| Topic              | Status | Notes / Notebooks |
+|---|---|---|
+| Introduction to ML | 🔄 Not Started | |
+| Regression         | ⬜ Not Started | |
+| Classification     | ⬜ Not Started | |
+| Clustering         | ⬜ Not Started | |
+| Natural Language Processing | ⬜ Not Started | |
+| Time Series                 | ⬜ Not Started | |
+| Reinforcement Learning      | ⬜ Not Started | |
+| Real-world ML               | ⬜ Not Started | |
+
+---
+
+## 🧠 Concepts I Must Master
+
+- [ ] Supervised Learning
+- [ ] Unsupervised Learning
+- [ ] Reinforcement Learning
+- [ ] Features and Labels
+- [ ] Training and Testing
+- [ ] Linear Regression
+- [ ] Logistic Regression
+- [ ] Decision Trees
+- [ ] Classification
+- [ ] Clustering
+- [ ] Model Evaluation
+- [ ] Overfitting and Underfitting
+- [ ] Feature Engineering
+- [ ] Cross-validation
+
+---
+
+## 🐍 Python & ML Libraries
+
+- [ ] NumPy
+- [ ] Pandas
+- [ ] Matplotlib
+- [ ] Seaborn
+- [ ] Scikit-learn
+
+---
+
+## 📓 My Notebooks
+
+All my practical implementations and experiments will be saved here.
+
+- Introduction:
+- Regression:
+- Classification:
+- Clustering:
+- NLP:
+- Time Series:
+
+---
+
+## 🎤 Interview Preparation
+
+For every algorithm, I will prepare:
+
+1. What is the algorithm?
+2. Why do we use it?
+3. How does it work?
+4. Mathematical intuition
+5. Real-world example
+6. Advantages and disadvantages
+7. Python implementation
+8. Interview questions
+
+---
+
+## 📅 Daily Study Log
+
+| Date | Topic Studied | Practical Work | Confidence (1–5) |
+|---|---|---|---|
+| | | | |
+
+---
+
+## 💡 My Learning Rules
+
+- Understand the intuition before memorizing.
+- Draw visual explanations.
+- Implement algorithms using Python.
+- Experiment with datasets.
+- Complete assignments independently.
+- Write simple revision notes.
+- Explain every concept in my own words.
+
+**Final Goal:** Become confident in implementing, understanding and explaining Machine Learning algorithms in technical interviews.
